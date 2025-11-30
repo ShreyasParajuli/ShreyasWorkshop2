@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shreyas Parajuli - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="video-wrapper">
+        <video autoplay muted loop playsinline class="background-video" poster="imageShreyas.jpeg">
+            <source src="Video.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <div class="video-overlay"></div>
+    </div>
+    <div class="header-content">
+        <h1>Shreyas Parajuli</h1>
+        <img src="imageShreyas.jpeg" alt="Shreyas Parajuli" class="header-photo">
+    </div>
+    
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+    
+    <nav id="nav">
+        <ul>
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+    <section id="about" class="section-light">
+        <h2>About Me</h2>
+        <p>I'm a Cybersecurity student at the University of Wolverhampton, focused on understanding the evolving digital threat landscape and its global impact. I work on building strong fundamentals in security, critical thinking, and the interdisciplinary challenges of modern cyber risks. I also bring prior experience in business development and marketing, which complements my technical expertise with strategic and organizational insights.</p>
+        <p>I'm particularly interested in how fintech and edtech innovations introduce both opportunities and vulnerabilities, and how cybersecurity connects with governance, policy, and strategic decision-making.</p>
+        <p><br><b>Focus Areas:</b><br>
+            • Cybersecurity fundamentals: threats, secure design, risk mitigation<br>
+            • Technology & society: security implications of fintech/edtech<br>
+            • Strategy & policy: cyber governance and resilience frameworks
+        </p>
+        <p>With curiosity and humility, I continually learn through research, case studies, and insights from industry professionals. My goal is to help build secure, scalable, and future-ready systems while connecting with mentors and experts shaping the cybersecurity field.</p>
+    </section>
+
+    <section id="skills" class="section-dark">
+        <h2>Skills</h2>
+        <ul class="skills-list">
+            <li>Vulnerability Assessment & Penetration Testing (VAPT)</li>
+            <li>AWS, Azure & GCP Cloud Platforms</li>
+            <li>Kali Linux, Burp Suite, Nmap, Wireshark</li>
+            <li>Python Scripting</li>
+            <li>Network Security & Threat Analysis</li>
+            <li>Windows & Linux Server Management</li>
+        </ul>
+    </section>
+
+    <section id="projects" class="section-light">
+        <h2>Projects</h2>
+        <div class="projects-grid">
+
+            <div class="project-card">
+                <h3>Vulnerable Web Application Lab</h3>
+                <p><strong>Tech Stack:</strong> PHP, MySQL, Apache, Docker<br><strong>Status:</strong> <em>Under Development</em></p>
+                <ul>
+                    <li>Deployed Vulnerable Web Application (DVWA) in isolated Docker environment</li>
+                    <li>Practicing SQL Injection, XSS, CSRF, File Inclusion, and Command Injection</li>
+                    <li>Documenting exploitation techniques and implementing secure fixes</li>
+                </ul>
+            </div>
+
+            <div class="project-card">
+                <h3>Automated Network Vulnerability Scanner</h3>
+                <p><strong>Tech Stack:</strong> Python, Scapy, Nmap, Schedule, ReportLab<br><strong>Status:</strong> <em>Under Development</em></p>
+                <ul>
+                    <li>Building custom port scanner with service detection and banner grabbing</li>
+                    <li>Integrating vulnerability checks using NSE scripts</li>
+                    <li>Generating automated PDF/HTML reports with risk ratings</li>
+                </ul>
+            </div>
+
+            <div class="project-card">
+                <h3>Personal SIEM using ELK Stack</h3>
+                <p><strong>Tech Stack:</strong> Elasticsearch, Logstash, Kibana, Beats, Docker<br><strong>Status:</strong> <em>Under Development</em></p>
+                <ul>
+                    <li>Centralized logging from Windows and Linux lab machines</li>
+                    <li>Creating detection dashboards for brute force, lateral movement, and malware</li>
+                    <li>Writing custom detection rules using KQL and Elasticsearch DSL</li>
+                </ul>
+            </div>
+
+            <div class="project-card">
+                <h3>AWS Cloud Security Posture Checker</h3>
+                <p><strong>Tech Stack:</strong> Python (boto3), AWS CLI, Terraform, GitHub Actions<br><strong>Status:</strong> <em>Under Development</em></p>
+                <ul>
+                    <li>Script to detect public S3 buckets, open security groups, and weak IAM policies</li>
+                    <li>Automated to suggest remediation and generate Terraform templates</li>
+                    <li>Scheduled scans via GitHub Actions</li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="experience" class="section-light">
+        <h2>Experience</h2>
+        <ul class="experience-list">
+
+            <li class="experience-item">
+                <h3>Business Development Officer</h3>
+                <p><b>Kangaroo Education Foundation</b> • Dec 2024 – Jun 2025</p>
+                <ul>
+                    <li>Led business development initiatives and student enrollment growth</li>
+                    <li>Conducted market research and strengthened institutional partnerships</li>
+                    <li>Collaborated with cross-functional teams to enhance service delivery</li>
+                </ul>
+            </li>
+
+            <li class="experience-item">
+                <h3>Marketing Officer → Promoted</h3>
+                <p><b>Kangaroo Education Foundation</b> • May 2024 – Dec 2024</p>
+                <ul>
+                    <li>Executed digital & offline marketing campaigns</li>
+                    <li>Managed student inquiries and lead generation</li>
+                    <li>Designed posters and social media content using Photoshop & Illustrator</li>
+                </ul>
+            </li>
+
+        </ul>
+    </section>
+
+    <section id="education" class="section-light">
+        <h2>Education</h2>
+        <ul class="education-list">
+            <li>
+                <h3>BSc (Hons) Cybersecurity</h3>
+                <p><b>University of Wolverhampton</b> • 2024 – 2027 (Expected)</p>
+            </li>
+        </ul>
+    </section>
+
+    <section id="contact" class="section-dark">
+        <h2>Contact</h2>
+        <p>Email: <a href="mailto:shreyasparajuli2@gmail.com">shreyasparajuli2@gmail.com</a></p>
+        <p>Phone: <a href="tel:+9779813977030">+977-9813977030</a></p>
+
+        <form id="contactForm">
+            <label>Name:</label><br>
+            <input type="text" required><br>
+
+            <label>Email:</label><br>
+            <input type="email" required><br>
+
+            <label>Message:</label><br>
+            <textarea required></textarea><br>
+
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+    </section>
+
+</main>
+
+<footer>
+    <p>&copy; 2025 Shreyas Parajuli. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
